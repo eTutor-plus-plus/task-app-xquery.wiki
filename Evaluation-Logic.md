@@ -10,7 +10,7 @@ In the next step, the submission and the solution get executed.
 
 ### 2.1. Execution of Submission
 
-In the second step, the submitted XQuery-statement is executed. During execution accesses to `etutor.xml` will be replaced with the path to the correct XML-document. If the solution tries to access a document other than `etutor.xml` or if the solution contains a syntax-error the evaluation will abort and return an corresponding error message with a grading of zero points.
+In the second step, the submitted XQuery-statement is executed. During execution accesses to `etutor.xml` will be replaced with the path to the correct XML-document. If the solution tries to access a document other than `etutor.xml` or if the solution contains a syntax-error the evaluation will abort and an corresponding error message with a grading of zero points will be returned.
 
 ### 2.2. Execution of Solution
 
@@ -34,4 +34,21 @@ The last step of the analysis is the comparison of the sorting. This is only don
 
 ## 4. Grading
 
+The achieved points are calculated based on the analysis result. If the schema is not valid, zero points will be awarded. If the submission is fully correct (i.e. no missing nodes, superfluous nodes, ... detected) then the maximum achievable points get awarded. If the schema is valid, but the submission is not correct, points are deducted from the maximum achievable points for each error (for details see Wiki page on Error categories). The minimum achievable points is always zero (no negative points possible).
+
 ## 5. Report
+
+The level of detail in the report depends on the submission mode and the feedback level.
+
+### 5.1. General Feedback
+
+If the submission mode is `RUN` the general feedback will state whether the syntax is correct or incorrect.
+Otherwise, the general feedback states whether the submission is correct or incorrect.
+
+### 5.2. Criteria
+
+The Syntax-criterion is always returned (correct or incorrect).
+
+If the submission mode is not `RUN` and the feedback-level is above zero, then a criterion for the schema will be added if the schema is invalid.
+
+For each error-category an criterion will be added if it is violated and the submission mode is not `RUN` and the feedback-level is above zero. If the submission mode is `SUBMIT` and the feedback level is above zero, only a general and no detailled message will be added.
