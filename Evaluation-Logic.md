@@ -52,3 +52,5 @@ The Syntax-criterion is always returned (correct or incorrect).
 If the submission mode is not `RUN` and the feedback-level is above zero, then a criterion for the schema will be added if the schema is invalid.
 
 For each error-category an criterion will be added if it is violated and the submission mode is not `RUN` and the feedback-level is above zero. If the submission mode is `SUBMIT` and the feedback level is above zero, only a general and no detailled message will be added.
+
+The submission query result will be added if the submission mode is `RUN` or `DIAGNOSE`.
