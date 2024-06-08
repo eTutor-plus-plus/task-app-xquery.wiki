@@ -18,7 +18,7 @@ If the submission mode is `RUN` the solution will not be executed and the result
 
 ## 3. Analysis
 
-In order to analyze the XQuery submission. The query results of the submission and the solution get compared.
+In order to analyze the XQuery submission the query results of the submission and the solution get compared.
 
 ### 3.1. Analysis of Structure
 
