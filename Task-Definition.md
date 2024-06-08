@@ -1,6 +1,6 @@
 ## Task Group
 
-Task groups consist of two sets of XML-documents. One set for Diagnose-Evaluation and one set for Submission-Evaluation.
+Task groups consist of two sets of XML-documents. One set for Diagnose (and Run)-Evaluation and one set for Submission-Evaluation.
 
 ## Task
 
