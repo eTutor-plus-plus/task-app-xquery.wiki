@@ -2,7 +2,7 @@ This page provides a brief overview of the evaluation logic of the XQuery app.
 
 ## 1. Initialization
 
-First, the corresponding XML document is selected depending on the selected execution mode. For execution mode `SUBMIT` the submission document is used, otherwise the `DIAGNOSE` document is used. Then the configured XQuery-Processor is initialized.
+First, the corresponding XML document is selected depending on the selected execution mode. For execution mode `SUBMIT` the submission-document is used, otherwise the diagnose-document is used. Then the configured XQuery-Processor is initialized.
 
 ## 2. Execution
 
