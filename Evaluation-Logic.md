@@ -34,7 +34,7 @@ The last step of the analysis is the comparison of the sorting. This is only don
 
 ## 4. Grading
 
-The achieved points are calculated based on the analysis result. If the schema is not valid, zero points will be awarded. If the submission is fully correct (i.e. no missing nodes, superfluous nodes, ... detected) then the maximum achievable points get awarded. If the schema is valid, but the submission is not correct, points are deducted from the maximum achievable points for each error (for details see Wiki page on Error categories). The minimum achievable points is always zero (no negative points possible).
+The achieved points are calculated based on the analysis result. If the schema is not valid, zero points will be awarded. If the submission is fully correct (i.e. no missing nodes, superfluous nodes, ... detected) then the maximum achievable points get awarded. If the schema is valid, but the submission is not correct, points are deducted from the maximum achievable points for each error (for details see [Wiki page](https://github.com/eTutor-plus-plus/task-app-xquery/wiki/Error%E2%80%90Categories) on Error categories). The minimum achievable points is always zero (no negative points possible).
 
 ## 5. Report
 
