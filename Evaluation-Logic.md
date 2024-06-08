@@ -10,7 +10,7 @@ In the next step, the submission and the solution get executed.
 
 ### 2.1. Execution of Submission
 
-In the second step, the submitted XQuery-statement is executed. During execution accesses to `etutor.xml` will be replaced with the path to the correct XML-document. If the solution tries to access a document other than `etutor.xml` or if the solution contains a syntax-error the evaluation will abort and an corresponding error message with a grading of zero points will be returned.
+In the second step, the submitted XQuery-statement is executed. During execution accesses to `etutor.xml` will be replaced with the path to the correct XML-document. If the submission tries to access a document other than `etutor.xml` or if the submission contains a syntax-error the evaluation will abort and an corresponding error message with a grading of zero points will be returned.
 
 ### 2.2. Execution of Solution
 
