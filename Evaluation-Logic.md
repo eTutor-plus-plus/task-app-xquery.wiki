@@ -26,7 +26,7 @@ First, the schema of the solution is generated as a DTD (Document Type Definitio
 
 ### 3.2. Comparison of Documents
 
-After analysis of the document structure the XML-documents of the submission query result and the solution query result get compared. This is done by first generating the diff between the two documents using the Pageseeder DiffX library. The diff (submission result annotated with diff information) then gets converted (with XSLT) to an XML-document that contains the relevant information for comparing the documents (missing nodes, superfluous nodes, missing attributes, superfluous attributes, incorrect node values, incorrect attribute values).
+After analysis of the document structure the XML-documents of the submission query result and the solution query result get compared. This is done by using the XMLUnit library.
 
 ### 3.3. Check sorting
 
